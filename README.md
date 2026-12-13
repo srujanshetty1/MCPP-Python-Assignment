@@ -1,1 +1,3 @@
-Srujan,MT26CS048,F
+Name:Srujan
+USN:MT26CS048
+Section :F
