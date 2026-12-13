@@ -1,4 +1,4 @@
-import patterns
-patterns.multiples_grid(5)
-print()
-patterns.star_pyramid(4)
+for i in range(1, 11):
+    for j in range(1, 11):
+        print(i * j, end="\t")
+    print()
